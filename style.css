@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 560px;
+    height: auto;
+    margin: 100px auto;
+    background-color: #eee;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.base {
+    width: 100%;
+    overflow: hidden;
+    display: block;
+}
+
+.block {
+    width: 135px;
+    padding: 5px 20px;
+    margin-left: 20px;
+    display: inline-block;
+}
+
+.base h4 {
+    font-size: 34px;
+    text-align: center;
+    font-family: sans-serif;
+    font-weight: normal;
+    margin-top: 0;
+    background: white;
+    color: #0000ff;
+    padding: 10px;
+    box-shadow: 0px 2px #bababa;
+}
+
+.title {
+    font-size: 20px;
+    text-align: left;
+    font-family: sans-serif;
+    font-weight: normal;
+    line-height: 0.5;
+    letter-spacing: 0.5px;
+    word-spacing: 2.7px;
+    color: #fd0202;
+    margin-top: 20px;
+}
+
+input[type="number"] {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto 10px;
+    padding: 12px;
+    outline: none;
+    min-height: 50px;
+    border: 2px solid #1804f8;
+    border-radius: 2px;
+    background-color: #f7f7f7;
+    color: #0420fa;
+    font-size: 17px;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+input[type="number"]:focus {
+    background-color: #ffffff;
+    border: 2px solid orange;
+}
+
+input[type="button"] {
+    width: 150px;
+    margin: 40px auto 0;
+    display: block;
+    padding: 14px 16px;
+    text-align: center;
+    font-size: 16px;
+    border-radius: 2px;
+    background-color: #2f00ff;
+    color: #ffffff;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+input[type="button"]:hover {
+    background-color: #2c8eea;
+}
+
+input[type="button"]:active {
+    background-color: #1f6bcc;
+}
+
+#age {
+    text-align: center;
+    margin: 20px 0;
+    padding: 10px;
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 20px;
+    font-weight: normal;
+    line-height: 1.5;
+    word-spacing: 2.7px;
+    color: rgb(255, 2, 2);
+}
